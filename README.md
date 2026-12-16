@@ -1,5 +1,10 @@
 # Replylark
 
+> [!WARNING]
+> **Demo and educational purposes only. Do not deploy this code as-is or use it in production.**
+>
+> The `/api/talk` endpoint has no authentication or rate limits. Anyone who can reach it can trigger paid API calls on your account. Keep the demo local, keep your API key on the server, and never commit `.env`.
+
 Ask a programming question out loud and hear a short reply. This Next.js 16.5 tutorial uses React, TypeScript, Tailwind CSS and AssemblyAI.
 
 ## Run locally
@@ -22,4 +27,12 @@ You need an [AssemblyAI account](https://www.assemblyai.com/dashboard/signup) wi
 - `app/api/talk/route.ts` receives the form data and coordinates the three API calls in `lib/assemblyai.ts`.
 - The browser displays the transcript and reply, then plays the returned audio. Refreshing the page clears the conversation.
 
-This is a local teaching example. Keep your key server-side and leave `.env` out of Git. The endpoint makes billable requests. Add authentication, rate limiting, input validation and upload limits before making it publicly accessible.
+## Rights and disclaimer
+
+© 2026 ByteGrad Sp. z o.o. All rights reserved.
+
+Publishing this repository grants no additional rights or licenses to ByteGrad’s code or materials. No rights may be inferred from this demo beyond those provided by applicable law or [GitHub’s Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users). Third-party software and services remain subject to their own terms.
+
+ByteGrad provides this demo “as is,” without warranties of any kind, including any guarantee of accuracy, security, availability, or fitness for a particular purpose. You are responsible for reviewing and testing the code and for any third-party charges you incur.
+
+To the fullest extent permitted by law, ByteGrad Sp. z o.o. disclaims liability for losses or damages arising from using or relying on this demo, including data loss, security incidents, and unexpected API charges. Nothing in this notice limits rights or liabilities that cannot legally be excluded.
