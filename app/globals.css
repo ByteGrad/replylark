@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@theme {
+  --color-canvas: #141419;
+  --color-ink: #f1eff5;
+  --color-muted: #b2adbd;
+  --color-panel: #1d1d24;
+  --color-line: #35343e;
+  --color-accent: #d7c7ff;
+  --color-on-accent: #241d33;
+  --animate-breathe: breathe 1.05s ease-in-out infinite alternate;
+
+  @keyframes breathe {
+    from { transform: scaleY(.8); }
+    to { transform: scaleY(1.13); }
+  }
+}
+
+@layer base {
+  body { @apply scheme-dark bg-canvas font-sans text-ink; }
+  :where(a, button, audio):focus-visible {
+    @apply outline-3 outline-offset-3 outline-[#c3a9ff];
+  }
+}
+
+@utility signal-grid {
+  background-image: linear-gradient(#ffffff08 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff08 1px, transparent 1px),
+    radial-gradient(ellipse at 68% 80%, #433347, transparent 72%);
+  background-size: 28px 28px, 28px 28px, auto;
+}
